@@ -1,6 +1,12 @@
 I have looked to see the latest Database Connection technology, given the use of MS SQL server. 
 Microsoft have a page detailing the suggested development routes (28/12/2020) that a user should follow. 
 
+
+https://docs.microsoft.com/en-us/sql/connect/sql-connection-libraries?view=sql-server-ver15
+
+This article provides download links to connection modules or drivers that your client programs can use for interacting with Microsoft SQL Server, and with its twin in the cloud Azure SQL Database. 
+C++	ODBC / OLE DB
+
 https://docs.microsoft.com/en-us/sql/connect/connect-history?view=sql-server-ver15
 
 Microsoft ODBC Driver for SQL Server
