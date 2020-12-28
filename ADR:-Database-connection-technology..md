@@ -17,4 +17,9 @@ Microsoft.Data.SqlClient
 Introduced in 2019, the Microsoft SqlClient Data Provider for SQL Server is an ADO.NET data provider supporting applications that target .NET Framework, .NET Core, and .NET Standard. For more information about the Microsoft.Data.SqlClient namespace, see Microsoft ADO.NET for SQL Server.
 
 
+Further: 
+https://docs.microsoft.com/en-us/sql/connect/oledb/oledb-driver-for-sql-server?view=sql-server-ver15
+3. Microsoft OLE DB Driver for SQL Server (MSOLEDBSQL)
+OLE DB was undeprecated and released in 2018.
 
+The new OLE DB provider is called the Microsoft OLE DB Driver for SQL Server (MSOLEDBSQL). The new provider will be updated with the most recent server features going forward.
