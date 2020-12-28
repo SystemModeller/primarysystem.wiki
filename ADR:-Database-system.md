@@ -1,0 +1,2 @@
+At this point I've chosen to go with Microsoft MS SQL Server. Whilst there are a number of other databases that could be considered, SQL server is a known entity for me and I can work with that. 
+I will look at abstracting out database features so that in future should other databases become a better fit then a change can be at least considered. 
